@@ -9,7 +9,7 @@ namespace ContextMenuManager.Controls
 {
     sealed class SendToList : MyList
     {
-        private static readonly string SendToPath = Environment.ExpandEnvironmentVariables(@"%AppData%\Microsoft\Windows\SendTo");
+        private static readonly string SendToPath = Environment.GetFolderPath(Environment.SpecialFolder.SendTo);
         private static readonly string DefaultSendToPath = Environment.ExpandEnvironmentVariables(@"%SystemDrive%\Users\Default\AppData\Roaming\Microsoft\Windows\SendTo");
 
         public void LoadItems()
